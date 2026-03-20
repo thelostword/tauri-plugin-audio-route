@@ -1,0 +1,21 @@
+[package]
+name = "tauri-plugin-audio-route"
+version = "0.2.0"
+authors = [ "losting" ]
+description = "A Tauri plugin to switch audio output between speaker and earpiece for WebView video playback"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/thelostword/tauri-plugin-audio-route"
+keywords = ["tauri", "plugin", "audio", "speaker", "earpiece", "android", "ios"]
+categories = ["gui", "api-bindings", "multimedia"]
+rust-version = "1.77.2"
+exclude = ["/examples", "/dist-js", "/guest-js", "/node_modules"]
+links = "tauri-plugin-audio-route"
+
+[dependencies]
+tauri = { version = "2.9.5" }
+serde = "1.0"
+thiserror = "2"
+
+[build-dependencies]
+tauri-plugin = { version = "2.5.2", features = ["build"] }
