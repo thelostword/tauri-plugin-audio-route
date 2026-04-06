@@ -1,6 +1,6 @@
 {
   "name": "tauri-plugin-audio-route",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": "losting",
   "description": "A Tauri plugin to switch audio output between speaker and earpiece for WebView video playback",
   "keywords": [

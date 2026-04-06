@@ -102,8 +102,8 @@ type AudioRoute = 'speaker' | 'earpiece';
 
 ## Platform Notes
 
-- **Android**: Uses `AudioManager` with `MODE_IN_COMMUNICATION`. Requires the `MODIFY_AUDIO_SETTINGS` permission (automatically declared by the plugin).
-- **iOS**: Uses `AVAudioSession` to override the audio output port.
+- **Android**: On API 31+ (Android 12+), uses `AudioManager.setCommunicationDevice()` / `communicationDevice`. On older versions, uses `AudioManager` with `MODE_IN_COMMUNICATION`. Requires the `MODIFY_AUDIO_SETTINGS` permission (automatically declared by the plugin).
+- **iOS**: Uses `AVAudioSession` with the `.playAndRecord` category to override the audio output port. **Important**: Your app's `Info.plist` must include `NSMicrophoneUsageDescription`, as the `.playAndRecord` category requires microphone permission declaration.
 - **Desktop**: Not supported; all calls return `success: false`.
 
 ## Credits and Thanks

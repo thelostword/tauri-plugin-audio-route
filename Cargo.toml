@@ -14,7 +14,7 @@ links = "tauri-plugin-audio-route"
 
 [dependencies]
 tauri = { version = "2.9.5" }
-serde = "1.0"
+serde = { version = "1.0", features = ["derive"] }
 thiserror = "2"
 
 [build-dependencies]
